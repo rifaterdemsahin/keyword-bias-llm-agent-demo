@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a0a1a"/><stop offset="100%" stop-color="#0d1b2a"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="450" y="30" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="18" font-weight="bold">🔄 UML Workflow — Naive vs Resilient Execution Sequence</text>
+  <line x1="80" y1="42" x2="820" y2="42" stroke="#00d4aa" stroke-width="1" opacity="0.4"/>
+
+  <!-- Lifelines -->
+  <text x="100" y="70" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="12" font-weight="bold">❌ Naive Agent</text>
+  <text x="300" y="70" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="12" font-weight="bold">🔧 Coordinator</text>
+  <text x="500" y="70" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">✅ Resilient Agent</text>
+  <text x="700" y="70" text-anchor="middle" fill="#a0a0d0" font-family="monospace" font-size="12" font-weight="bold">🖥️ Infrastructure</text>
+
+  <!-- Lifeline lines -->
+  <line x1="100" y1="85" x2="100" y2="650" stroke="#e94560" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+  <line x1="300" y1="85" x2="300" y2="650" stroke="#00d4aa" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+  <line x1="500" y1="85" x2="500" y2="650" stroke="#4ade80" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+  <line x1="700" y1="85" x2="700" y2="650" stroke="#a0a0d0" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+
+  <!-- NAIVE PATH -->
+  <!-- Step1: keyword match -->
+  <rect x="60" y="100" width="80" height="36" rx="4" fill="#e94560" opacity="0.2" stroke="#e94560" stroke-width="1"/>
+  <text x="100" y="123" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="9">"account" found</text>
+  <line x1="100" y1="136" x2="700" y2="170" stroke="#e94560" stroke-width="1" marker-end="url(#arrowR)"/>
+
+  <!-- Step2: getCustomer called first -->
+  <rect x="660" y="170" width="80" height="36" rx="4" fill="#e94560" opacity="0.2" stroke="#e94560" stroke-width="1"/>
+  <text x="700" y="188" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="9">getCustomer</text>
+  <text x="700" y="200" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="8">called 78%</text>
+
+  <!-- Step3: escalation -->
+  <line x1="700" y1="206" x2="300" y2="240" stroke="#e94560" stroke-width="1"/>
+  <rect x="260" y="240" width="80" height="30" rx="4" fill="#e94560" opacity="0.3" stroke="#e94560" stroke-width="1"/>
+  <text x="300" y="260" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="9">ESCALATE ⚠️</text>
+  <line x1="300" y1="270" x2="100" y2="300" stroke="#e94560" stroke-width="1" stroke-dasharray="4,2"/>
+
+  <!-- Naive result -->
+  <rect x="60" y="300" width="80" height="30" rx="4" fill="#e94560" opacity="0.4" stroke="#e94560" stroke-width="1.5"/>
+  <text x="100" y="320" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="9" font-weight="bold">❌ FAILED</text>
+
+  <!-- RESILIENT PATH -->
+  <!-- Step1: intent parse -->
+  <rect x="460" y="370" width="80" height="36" rx="4" fill="#4ade80" opacity="0.2" stroke="#4ade80" stroke-width="1"/>
+  <text x="500" y="388" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">extract order</text>
+  <text x="500" y="400" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="8">ID first</text>
+  <line x1="500" y1="406" x2="700" y2="440" stroke="#4ade80" stroke-width="1" marker-end="url(#arrowG)"/>
+
+  <!-- Step2: lookupOrder called -->
+  <rect x="660" y="440" width="80" height="36" rx="4" fill="#4ade80" opacity="0.2" stroke="#4ade80" stroke-width="1"/>
+  <text x="700" y="458" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">lookupOrder</text>
+  <text x="700" y="470" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="8">called 93%</text>
+
+  <!-- Step3: retry loop -->
+  <line x1="700" y1="476" x2="700" y2="510" stroke="#4ade80" stroke-width="1"/>
+  <rect x="660" y="510" width="80" height="30" rx="4" fill="#4ade80" opacity="0.15" stroke="#4ade80" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="700" y="525" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="8">retry x3</text>
+  <text x="700" y="536" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="7">transient</text>
+
+  <!-- Step4: success -->
+  <line x1="700" y1="540" x2="500" y2="570" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="460" y="570" width="80" height="30" rx="4" fill="#4ade80" opacity="0.3" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="500" y="590" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9" font-weight="bold">✅ RESOLVED</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="355" x2="740" y2="355" stroke="#666" stroke-width="1" stroke-dasharray="10,5"/>
+  <text x="400" y="348" text-anchor="middle" fill="#666" font-family="monospace" font-size="10">─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─</text>
+
+  <!-- Labels -->
+  <text x="100" y="345" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10">78% wrong tool</text>
+  <text x="500" y="360" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="10">93% correct tool</text>
+
+  <!-- Bottom note -->
+  <line x1="80" y1="630" x2="820" y2="630" stroke="#444" stroke-width="0.5"/>
+  <text x="450" y="650" text-anchor="middle" fill="#555" font-family="monospace" font-size="10">🔑 The resilient agent uses intent parsing + retry loops instead of keyword-triggered escalation</text>
+  <text x="450" y="668" text-anchor="middle" fill="#555" font-family="monospace" font-size="10">Typed errors (TransientError vs FatalError) provide clean architectural seams for branching logic</text>
+
+  <defs>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#e94560"/></marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#4ade80"/></marker>
+  </defs>
+
+  <text x="890" y="690" text-anchor="end" fill="#444" font-family="monospace" font-size="9">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+</svg>

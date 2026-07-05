@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a1a0d"/><stop offset="100%" stop-color="#0d2a15"/></linearGradient>
+    <filter id="glowG"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <text x="400" y="35" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="18" font-weight="bold">✅ Scene 3: The Resilient Architecture — Three Pillars of Protection</text>
+  <line x1="60" y1="48" x2="740" y2="48" stroke="#4ade80" stroke-width="1" opacity="0.4"/>
+
+  <!-- Three Pillars -->
+  <!-- Pillar 1: Context Fork -->
+  <rect x="30" y="80" width="220" height="200" rx="8" fill="#0a1a10" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="30" y="80" width="220" height="35" rx="8" fill="#4ade80" opacity="0.2"/>
+  <text x="140" y="103" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">🧠 Context:Fork</text>
+  <text x="50" y="140" fill="#a0d0b0" font-family="monospace" font-size="10">🔄 Sandbox Isolation</text>
+  <text x="50" y="158" fill="#80b090" font-family="monospace" font-size="9">Each tool call gets clean</text>
+  <text x="50" y="173" fill="#80b090" font-family="monospace" font-size="9">context — no token leak</text>
+  <line x1="40" y1="185" x2="240" y2="185" stroke="#4ade80" stroke-width="0.5" opacity="0.2"/>
+  <text x="50" y="205" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Prevents context</text>
+  <text x="50" y="220" fill="#a0d0b0" font-family="monospace" font-size="10">   pollution</text>
+  <text x="50" y="240" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Reduces token usage</text>
+  <text x="50" y="258" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Isolates failures</text>
+
+  <!-- Pillar 2: Allowed Tools -->
+  <rect x="290" y="80" width="220" height="200" rx="8" fill="#0a1a10" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="290" y="80" width="220" height="35" rx="8" fill="#4ade80" opacity="0.2"/>
+  <text x="400" y="103" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">🛡️ Allowed-Tools</text>
+  <text x="310" y="140" fill="#a0d0b0" font-family="monospace" font-size="10">🔒 Validation Shield</text>
+  <text x="310" y="158" fill="#80b090" font-family="monospace" font-size="9">Whitelist of approved</text>
+  <text x="310" y="173" fill="#80b090" font-family="monospace" font-size="9">tool calls only</text>
+  <line x1="300" y1="185" x2="500" y2="185" stroke="#4ade80" stroke-width="0.5" opacity="0.2"/>
+  <text x="310" y="205" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Blocks destructive</text>
+  <text x="310" y="220" fill="#a0d0b0" font-family="monospace" font-size="10">   tool calls</text>
+  <text x="310" y="240" fill="#a0d0b0" font-family="monospace" font-size="10">✅ 100% unauthorized</text>
+  <text x="310" y="258" fill="#a0d0b0" font-family="monospace" font-size="10">✅ request blocking</text>
+
+  <!-- Pillar 3: Argument Hint -->
+  <rect x="550" y="80" width="220" height="200" rx="8" fill="#0a1a10" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="550" y="80" width="220" height="35" rx="8" fill="#4ade80" opacity="0.2"/>
+  <text x="660" y="103" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">🎯 Argument-Hint</text>
+  <text x="570" y="140" fill="#a0d0b0" font-family="monospace" font-size="10">🧹 Token Filter</text>
+  <text x="570" y="158" fill="#80b090" font-family="monospace" font-size="9">Minimize prompt input</text>
+  <text x="570" y="173" fill="#80b090" font-family="monospace" font-size="9">to essential data only</text>
+  <line x1="560" y1="185" x2="760" y2="185" stroke="#4ade80" stroke-width="0.5" opacity="0.2"/>
+  <text x="570" y="205" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Reduces prompt size</text>
+  <text x="570" y="220" fill="#a0d0b0" font-family="monospace" font-size="10">   by 40-60%</text>
+  <text x="570" y="240" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Faster inference</text>
+  <text x="570" y="258" fill="#a0d0b0" font-family="monospace" font-size="10">✅ Lower latency</text>
+
+  <!-- Resilient Flow -->
+  <rect x="30" y="310" width="740" height="140" rx="8" fill="#0a1a0d" stroke="#4ade80" stroke-width="1"/>
+  <text x="400" y="335" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="11" font-weight="bold">🔄 Resilient Execution Flow</text>
+
+  <rect x="50" y="350" width="120" height="40" rx="4" fill="#4ade80" opacity="0.15" stroke="#4ade80" stroke-width="1"/>
+  <text x="110" y="368" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">📥 Parse Intent</text>
+  <text x="110" y="382" text-anchor="middle" fill="#80b090" font-family="monospace" font-size="7">extract order ID</text>
+
+  <line x1="170" y1="370" x2="210" y2="370" stroke="#4ade80" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <rect x="220" y="350" width="120" height="40" rx="4" fill="#4ade80" opacity="0.15" stroke="#4ade80" stroke-width="1"/>
+  <text x="280" y="368" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">🔍 lookupOrder</text>
+  <text x="280" y="382" text-anchor="middle" fill="#80b090" font-family="monospace" font-size="7">correct tool first</text>
+
+  <line x1="340" y1="370" x2="380" y2="370" stroke="#4ade80" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <rect x="390" y="350" width="120" height="40" rx="4" fill="#4ade80" opacity="0.15" stroke="#4ade80" stroke-width="1"/>
+  <text x="450" y="368" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">🔄 Retry Logic</text>
+  <text x="450" y="382" text-anchor="middle" fill="#80b090" font-family="monospace" font-size="7">3x for transient</text>
+
+  <line x1="510" y1="370" x2="550" y2="370" stroke="#4ade80" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <rect x="560" y="350" width="120" height="40" rx="4" fill="#4ade80" opacity="0.25" stroke="#4ade80" stroke-width="2"/>
+  <text x="620" y="368" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="9">✅ Resolved</text>
+  <text x="620" y="382" text-anchor="middle" fill="#80b090" font-family="monospace" font-size="7">93% success rate</text>
+
+  <text x="400" y="420" text-anchor="middle" fill="#666" font-family="monospace" font-size="9">🔑 Intent is parsed BEFORE keyword matching. Tool selection is intent-driven, not keyword-triggered.</text>
+
+  <text x="790" y="492" text-anchor="end" fill="#444" font-family="monospace" font-size="8">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+
+  <defs>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#4ade80"/></marker>
+  </defs>
+</svg>

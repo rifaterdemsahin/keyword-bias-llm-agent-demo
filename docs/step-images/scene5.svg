@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0d0d1a"/><stop offset="100%" stop-color="#151530"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <text x="400" y="35" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="18" font-weight="bold">🎯 Scene 5: Key Takeaway — Design for Semantic Robustness</text>
+  <line x1="80" y1="48" x2="720" y2="48" stroke="#e94560" stroke-width="1" opacity="0.4"/>
+
+  <!-- Main takeaway card -->
+  <rect x="60" y="75" width="680" height="160" rx="10" fill="#15152a" stroke="#facc15" stroke-width="2"/>
+  <rect x="60" y="75" width="680" height="40" rx="10" fill="#facc15" opacity="0.15"/>
+  <text x="400" y="101" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="15" font-weight="bold">🔑 Root Cause: Base Training Bias Overrides Tool Descriptions</text>
+
+  <text x="100" y="140" fill="#d0d0e0" font-family="monospace" font-size="12">LLMs carry deep semantic associations from their pre-training data.</text>
+  <text x="100" y="162" fill="#d0d0e0" font-family="monospace" font-size="12">The word "account" is statistically bound to customer/profile operations.</text>
+  <text x="100" y="184" fill="#d0d0e0" font-family="monospace" font-size="12">When a query contains this trigger word, model base weights override</text>
+  <text x="100" y="206" fill="#d0d0e0" font-family="monospace" font-size="12">the system's tool descriptions, causing incorrect function call selection.</text>
+  <text x="100" y="228" fill="#e94560" font-family="monospace" font-size="12">💡 Solution: Intent-based routing with structured escalation contracts</text>
+
+  <!-- Three rules -->
+  <rect x="60" y="260" width="680" height="80" rx="8" fill="#0a1a15" stroke="#4ade80" stroke-width="1"/>
+  <text x="400" y="285" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">🏗️ Architectural Principles for Robust AI Agents</text>
+  <text x="100" y="310" fill="#a0d0b0" font-family="monospace" font-size="11">1️⃣ Intent Parse First — extract semantic meaning before keyword matching</text>
+  <text x="100" y="328" fill="#a0d0b0" font-family="monospace" font-size="11">2️⃣ Structured Escalation — return typed results, not raw exceptions</text>
+
+  <!-- CTA -->
+  <rect x="180" y="370" width="440" height="55" rx="8" fill="#1a1a10" stroke="#facc15" stroke-width="2"/>
+  <text x="400" y="393" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="13" font-weight="bold">🚀 Build agents that reason about intent, not react to keywords</text>
+  <text x="400" y="412" text-anchor="middle" fill="#a0a0d0" font-family="monospace" font-size="10">▶ See the full implementation: src/subagent-resilient.js</text>
+
+  <text x="400" y="470" text-anchor="middle" fill="#555" font-family="monospace" font-size="10">📐 Claude AI Architect Exam — Customer Support Resolution Agent — Keyword Bias Demo</text>
+  <text x="790" y="492" text-anchor="end" fill="#444" font-family="monospace" font-size="8">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+</svg>

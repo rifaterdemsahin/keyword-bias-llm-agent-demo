@@ -1,0 +1,24 @@
+{
+  "name": "remotion-keyword-bias",
+  "version": "1.0.0",
+  "description": "Remotion compositions for keyword bias LLM agent demo",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render:scene1": "npx remotion render Scene1_Intro remotion/exports/scene1-intro.mp4",
+    "render:scene2": "npx remotion render Scene2_NaiveFails remotion/exports/scene2-naive.mp4",
+    "render:scene3": "npx remotion render Scene3_ResilientSucceeds remotion/exports/scene3-resilient.mp4",
+    "render:scene4": "npx remotion render Scene4_Metrics remotion/exports/scene4-metrics.mp4",
+    "render:scene5": "npx remotion render Scene5_Conclusion remotion/exports/scene5-conclusion.mp4",
+    "render:full": "npx remotion render FullVideo remotion/exports/full-video.mp4",
+    "render:all": "npm run render:scene1 && npm run render:scene2 && npm run render:scene3 && npm run render:scene4 && npm run render:scene5 && npm run render:full"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

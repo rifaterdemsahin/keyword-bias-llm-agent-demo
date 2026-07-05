@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a1628"/><stop offset="100%" stop-color="#0d2040"/></linearGradient>
+    <filter id="glowC"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="400" y="35" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="18" font-weight="bold">🧠 Scene 1: The Problem — Keyword Bias in LLM Tool Selection</text>
+  <line x1="100" y1="48" x2="700" y2="48" stroke="#00d4aa" stroke-width="1" opacity="0.4"/>
+
+  <!-- Left: brain -->
+  <circle cx="200" cy="160" r="60" fill="none" stroke="#00d4aa" stroke-width="2" opacity="0.6"/>
+  <text x="200" y="155" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="28">🧠</text>
+  <text x="200" y="240" text-anchor="middle" fill="#a0d0c0" font-family="monospace" font-size="11">LLM Base</text>
+  <text x="200" y="256" text-anchor="middle" fill="#a0d0c0" font-family="monospace" font-size="11">Training</text>
+
+  <!-- Right: tool list -->
+  <rect x="380" y="110" width="200" height="120" rx="6" fill="#1a1a3e" stroke="#00d4aa" stroke-width="1"/>
+  <text x="480" y="135" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="11" font-weight="bold">📋 Tool Descriptions</text>
+  <line x1="390" y1="142" x2="570" y2="142" stroke="#00d4aa" stroke-width="0.5" opacity="0.3"/>
+  <text x="395" y="160" fill="#a0a0d0" font-family="monospace" font-size="9">get_customer(id) —</text>
+  <text x="395" y="173" fill="#a0a0d0" font-family="monospace" font-size="9">"retrieve customer profile"</text>
+  <line x1="390" y1="180" x2="570" y2="180" stroke="#444" stroke-width="0.3"/>
+  <text x="395" y="195" fill="#a0a0d0" font-family="monospace" font-size="9">lookup_order(id) —</text>
+  <text x="395" y="208" fill="#a0a0d0" font-family="monospace" font-size="9">"retrieve order details"</text>
+
+  <!-- Arrow from brain to tools with conflict -->
+  <line x1="260" y1="145" x2="380" y2="145" stroke="#facc15" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="320" y="138" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="9">overrides</text>
+
+  <!-- Conflict zone -->
+  <rect x="380" y="270" width="200" height="80" rx="6" fill="#2a1a1a" stroke="#e94560" stroke-width="1.5"/>
+  <text x="480" y="295" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="11" font-weight="bold">⚠️ Keyword Conflict</text>
+  <text x="395" y="315" fill="#d0a0a0" font-family="monospace" font-size="9">"account" → get_customer</text>
+  <text x="395" y="332" fill="#d0a0a0" font-family="monospace" font-size="9">But intent is order lookup</text>
+
+  <!-- Query example -->
+  <rect x="100" y="300" width="230" height="60" rx="6" fill="#0a1a1a" stroke="#facc15" stroke-width="1.5"/>
+  <text x="215" y="318" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="10">🗣️ Customer Query</text>
+  <text x="215" y="338" text-anchor="middle" fill="#ffd" font-family="monospace" font-size="10">"I want to check my account</text>
+  <text x="215" y="352" text-anchor="middle" fill="#ffd" font-family="monospace" font-size="10">for the order I placed"</text>
+
+  <!-- Result -->
+  <rect x="620" y="300" width="150" height="60" rx="6" fill="#e94560" opacity="0.2" stroke="#e94560" stroke-width="1.5"/>
+  <text x="695" y="320" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10" font-weight="bold">❌ Wrong Call</text>
+  <text x="695" y="340" text-anchor="middle" fill="#d0a0a0" font-family="monospace" font-size="9">getCustomer→escalate</text>
+
+  <!-- Bottom -->
+  <text x="400" y="470" text-anchor="middle" fill="#555" font-family="monospace" font-size="10">🔑 Base training associations override tool descriptions 78% of the time when "account" is present</text>
+  <text x="790" y="492" text-anchor="end" fill="#444" font-family="monospace" font-size="8">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+</svg>

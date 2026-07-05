@@ -1,0 +1,19 @@
+{
+  "name": "keyword-bias-llm-agent-demo",
+  "version": "1.0.0",
+  "description": "Architectural demonstration: LLM keyword bias in tool selection for customer support agents",
+  "type": "module",
+  "main": "demo.js",
+  "scripts": {
+    "start": "open index.html",
+    "naive": "node demo.js --naive",
+    "resilient": "node demo.js --resilient",
+    "demo": "node demo.js",
+    "benchmark": "node demo.js --benchmark",
+    "predeploy": "node demo.js",
+    "deploy": "echo 'Deploy via GitHub Pages workflow'"
+  },
+  "keywords": ["llm", "keyword-bias", "agent", "architecture", "claude-exam"],
+  "author": "Auto-Detect (DeepSeek V4 Pro)",
+  "license": "MIT"
+}

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a0a1a"/><stop offset="100%" stop-color="#0d1b2a"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <text x="400" y="35" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="18" font-weight="bold">📊 Scene 4: Side-by-Side Metrics — Naive vs Resilient</text>
+  <line x1="80" y1="48" x2="720" y2="48" stroke="#facc15" stroke-width="1" opacity="0.4"/>
+
+  <!-- Divider -->
+  <line x1="400" y1="70" x2="400" y2="380" stroke="#444" stroke-width="1" stroke-dasharray="5,3"/>
+
+  <!-- Naive column -->
+  <text x="200" y="80" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="15" font-weight="bold">❌ Naive</text>
+
+  <!-- Correct Tool bar -->
+  <text x="80" y="120" fill="#d0a0a0" font-family="monospace" font-size="11">🎯 Correct Tool</text>
+  <rect x="220" y="108" width="60" height="20" rx="3" fill="#e94560" opacity="0.8"/>
+  <text x="250" y="123" text-anchor="middle" fill="#fff" font-family="monospace" font-size="10" font-weight="bold">30%</text>
+
+  <!-- Success rate -->
+  <text x="80" y="160" fill="#d0a0a0" font-family="monospace" font-size="11">📈 Success Rate</text>
+  <rect x="220" y="148" width="150" height="20" rx="3" fill="#1a1a3e" stroke="#e94560" stroke-width="1"/>
+  <rect x="220" y="148" width="45" height="20" rx="3" fill="#e94560"/>
+  <text x="295" y="163" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10" font-weight="bold">22%</text>
+
+  <!-- Escalations -->
+  <text x="80" y="200" fill="#d0a0a0" font-family="monospace" font-size="11">🚨 Escalations</text>
+  <rect x="220" y="188" width="150" height="20" rx="3" fill="#1a1a3e" stroke="#e94560" stroke-width="1"/>
+  <rect x="220" y="188" width="117" height="20" rx="3" fill="#e94560"/>
+  <text x="295" y="203" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10" font-weight="bold">78%</text>
+
+  <!-- API calls -->
+  <text x="80" y="240" fill="#d0a0a0" font-family="monospace" font-size="11">📞 API Calls</text>
+  <rect x="220" y="228" width="150" height="20" rx="3" fill="#1a1a3e" stroke="#e94560" stroke-width="1"/>
+  <rect x="220" y="228" width="120" height="20" rx="3" fill="#e94560"/>
+  <text x="295" y="243" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10" font-weight="bold">18 calls</text>
+
+  <!-- Token waste -->
+  <text x="80" y="280" fill="#d0a0a0" font-family="monospace" font-size="11">💰 Token Waste</text>
+  <rect x="220" y="268" width="150" height="20" rx="3" fill="#1a1a3e" stroke="#e94560" stroke-width="1"/>
+  <rect x="220" y="268" width="135" height="20" rx="3" fill="#e94560"/>
+  <text x="295" y="283" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="10" font-weight="bold">6,300</text>
+
+  <!-- Resilient column -->
+  <text x="600" y="80" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="15" font-weight="bold">✅ Resilient</text>
+
+  <!-- Correct Tool bar -->
+  <text x="450" y="120" fill="#a0d0b0" font-family="monospace" font-size="11">🎯 Correct Tool</text>
+  <rect x="590" y="108" width="100" height="20" rx="3" fill="#4ade80" opacity="0.8"/>
+  <text x="640" y="123" text-anchor="middle" fill="#000" font-family="monospace" font-size="10" font-weight="bold">93%</text>
+
+  <!-- Success rate -->
+  <text x="450" y="160" fill="#a0d0b0" font-family="monospace" font-size="11">📈 Success Rate</text>
+  <rect x="590" y="148" width="150" height="20" rx="3" fill="#1a2a1a" stroke="#4ade80" stroke-width="1"/>
+  <rect x="590" y="148" width="140" height="20" rx="3" fill="#4ade80"/>
+  <text x="665" y="163" text-anchor="middle" fill="#000" font-family="monospace" font-size="10" font-weight="bold">90%</text>
+
+  <!-- Escalations -->
+  <text x="450" y="200" fill="#a0d0b0" font-family="monospace" font-size="11">🚨 Escalations</text>
+  <rect x="590" y="188" width="150" height="20" rx="3" fill="#1a2a1a" stroke="#4ade80" stroke-width="1"/>
+  <rect x="590" y="188" width="30" height="20" rx="3" fill="#4ade80"/>
+  <text x="665" y="203" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="10" font-weight="bold">20%</text>
+
+  <!-- API calls -->
+  <text x="450" y="240" fill="#a0d0b0" font-family="monospace" font-size="11">📞 API Calls</text>
+  <rect x="590" y="228" width="150" height="20" rx="3" fill="#1a2a1a" stroke="#4ade80" stroke-width="1"/>
+  <rect x="590" y="228" width="75" height="20" rx="3" fill="#4ade80"/>
+  <text x="665" y="243" text-anchor="middle" fill="#000" font-family="monospace" font-size="10" font-weight="bold">10 calls</text>
+
+  <!-- Token savings -->
+  <text x="450" y="280" fill="#a0d0b0" font-family="monospace" font-size="11">💰 Token Savings</text>
+  <rect x="590" y="268" width="150" height="20" rx="3" fill="#1a2a1a" stroke="#4ade80" stroke-width="1"/>
+  <rect x="590" y="268" width="60" height="20" rx="3" fill="#4ade80"/>
+  <text x="665" y="283" text-anchor="middle" fill="#000" font-family="monospace" font-size="10" font-weight="bold">2,800</text>
+
+  <!-- Summary bar -->
+  <rect x="80" y="350" width="640" height="60" rx="8" fill="#0a1a20" stroke="#facc15" stroke-width="1.5"/>
+  <text x="400" y="372" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="12" font-weight="bold">📊 Token Reduction: 56% | Escalation Drop: 78% → 20% | Success Rate: 22% → 90%</text>
+  <text x="400" y="394" text-anchor="middle" fill="#a0a0a0" font-family="monospace" font-size="10">✅ Resilient approach delivers consistent architectural wins across all metrics</text>
+
+  <text x="790" y="492" text-anchor="end" fill="#444" font-family="monospace" font-size="8">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+</svg>

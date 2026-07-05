@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a0a1a"/><stop offset="100%" stop-color="#0d1b2a"/></linearGradient>
+    <linearGradient id="class1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a1a3e"/><stop offset="100%" stop-color="#252550"/></linearGradient>
+    <linearGradient id="class2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e3a2e"/><stop offset="100%" stop-color="#2a4a3a"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="20" font-weight="bold">📐 UML Class Diagram — Keyword Bias LLM Agent Architecture</text>
+  <line x1="100" y1="45" x2="800" y2="45" stroke="#00d4aa" stroke-width="1" opacity="0.5"/>
+
+  <!-- Customer class -->
+  <rect x="50" y="70" width="200" height="150" rx="6" fill="url(#class1)" stroke="#00d4aa" stroke-width="1.5"/>
+  <rect x="50" y="70" width="200" height="30" rx="6" fill="#00d4aa" opacity="0.3"/>
+  <text x="150" y="90" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="14" font-weight="bold">👤 Customer</text>
+  <text x="62" y="115" fill="#a0a0d0" font-family="monospace" font-size="11">+ id: String</text>
+  <text x="62" y="132" fill="#a0a0d0" font-family="monospace" font-size="11">+ name: String</text>
+  <text x="62" y="149" fill="#a0a0d0" font-family="monospace" font-size="11">+ email: String</text>
+  <text x="62" y="166" fill="#a0a0d0" font-family="monospace" font-size="11">+ accounts: String[]</text>
+  <line x1="50" y1="175" x2="250" y2="175" stroke="#00d4aa" stroke-width="0.5" opacity="0.3"/>
+  <text x="62" y="192" fill="#80ccc0" font-family="monospace" font-size="11">+ constructor(opts)</text>
+
+  <!-- Order class -->
+  <rect x="50" y="250" width="200" height="150" rx="6" fill="url(#class1)" stroke="#00d4aa" stroke-width="1.5"/>
+  <rect x="50" y="250" width="200" height="30" rx="6" fill="#00d4aa" opacity="0.3"/>
+  <text x="150" y="270" text-anchor="middle" fill="#00d4aa" font-family="monospace" font-size="14" font-weight="bold">📦 Order</text>
+  <text x="62" y="295" fill="#a0a0d0" font-family="monospace" font-size="11">+ id: String</text>
+  <text x="62" y="312" fill="#a0a0d0" font-family="monospace" font-size="11">+ customerId: String</text>
+  <text x="62" y="329" fill="#a0a0d0" font-family="monospace" font-size="11">+ item: String</text>
+  <text x="62" y="346" fill="#a0a0d0" font-family="monospace" font-size="11">+ status: String</text>
+  <text x="62" y="363" fill="#a0a0d0" font-family="monospace" font-size="11">+ placedAt: String</text>
+  <line x1="50" y1="372" x2="250" y2="372" stroke="#00d4aa" stroke-width="0.5" opacity="0.3"/>
+  <text x="62" y="389" fill="#80ccc0" font-family="monospace" font-size="11">+ constructor(opts)</text>
+
+  <!-- IntentResult class -->
+  <rect x="350" y="70" width="220" height="180" rx="6" fill="url(#class2)" stroke="#4ade80" stroke-width="1.5"/>
+  <rect x="350" y="70" width="220" height="30" rx="6" fill="#4ade80" opacity="0.3"/>
+  <text x="460" y="90" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="14" font-weight="bold">📋 IntentResult</text>
+  <text x="362" y="115" fill="#a0d0b0" font-family="monospace" font-size="11">+ status: String</text>
+  <text x="362" y="132" fill="#a0d0b0" font-family="monospace" font-size="11">+ toolCalled: String</text>
+  <text x="362" y="149" fill="#a0d0b0" font-family="monospace" font-size="11">+ data: Object | null</text>
+  <text x="362" y="166" fill="#a0d0b0" font-family="monospace" font-size="11">+ partialResults: Array</text>
+  <text x="362" y="183" fill="#a0d0b0" font-family="monospace" font-size="11">+ attemptLog: Array</text>
+  <text x="362" y="200" fill="#a0d0b0" font-family="monospace" font-size="11">+ escalated: Boolean</text>
+  <line x1="350" y1="218" x2="570" y2="218" stroke="#4ade80" stroke-width="0.5" opacity="0.3"/>
+  <text x="362" y="235" fill="#80cc90" font-family="monospace" font-size="11">+ constructor(opts)</text>
+
+  <!-- TransientError & FatalError -->
+  <rect x="350" y="280" width="220" height="120" rx="6" fill="#2a1a1a" stroke="#e94560" stroke-width="1.5"/>
+  <rect x="350" y="280" width="220" height="30" rx="6" fill="#e94560" opacity="0.3"/>
+  <text x="460" y="300" text-anchor="middle" fill="#e94560" font-family="monospace" font-size="14" font-weight="bold">⚠️ Error Classes</text>
+  <text x="362" y="325" fill="#d0a0a0" font-family="monospace" font-size="11">TransientError { recoverable: true }</text>
+  <text x="362" y="342" fill="#d0a0a0" font-family="monospace" font-size="11">  ├─ NetworkTimeoutError</text>
+  <text x="362" y="359" fill="#d0a0a0" font-family="monospace" font-size="11">FatalError { recoverable: false }</text>
+  <text x="362" y="376" fill="#d0a0a0" font-family="monospace" font-size="11">  ├─ AuthFailureError</text>
+
+  <!-- Duck-Typed Interface -->
+  <rect x="630" y="70" width="230" height="100" rx="6" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="630" y="70" width="230" height="30" rx="6" fill="#facc15" opacity="0.3"/>
+  <text x="745" y="90" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="14" font-weight="bold">🦆 DuckTypedContract</text>
+  <text x="642" y="120" fill="#e0d080" font-family="monospace" font-size="12">resolveIntent(query) → IntentResult</text>
+  <text x="642" y="140" fill="#e0d080" font-family="monospace" font-size="12">Same interface for both agents</text>
+
+  <!-- Relationships -->
+  <line x1="250" y1="145" x2="350" y2="145" stroke="#facc15" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="300" y="138" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="9">uses</text>
+
+  <line x1="250" y1="325" x2="350" y2="325" stroke="#facc15" stroke-width="1"/>
+  <text x="300" y="318" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="9">uses</text>
+
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#facc15"/></marker></defs>
+
+  <!-- Coordinator -->
+  <rect x="630" y="200" width="230" height="90" rx="6" fill="url(#class1)" stroke="#facc15" stroke-width="1.5"/>
+  <rect x="630" y="200" width="230" height="30" rx="6" fill="#facc15" opacity="0.3"/>
+  <text x="745" y="220" text-anchor="middle" fill="#facc15" font-family="monospace" font-size="14" font-weight="bold">🎮 Coordinator</text>
+  <text x="642" y="248" fill="#a0a0d0" font-family="monospace" font-size="11">+ compare() → Metrics</text>
+  <text x="642" y="265" fill="#a0a0d0" font-family="monospace" font-size="11">Works against duck-typed contract</text>
+
+  <!-- Bottom legend -->
+  <text x="450" y="440" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">🦆 Duck-typed contract enables swapping naive and resilient implementations transparently</text>
+  <text x="450" y="460" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">Typed errors form architectural seams — callers branch on recoverable vs. fatal programmatically</text>
+
+  <text x="890" y="585" text-anchor="end" fill="#444" font-family="monospace" font-size="9">🤖 Auto-Detect (DeepSeek V4 Pro)</text>
+</svg>
